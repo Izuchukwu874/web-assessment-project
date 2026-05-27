@@ -1,0 +1,279 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: linear-gradient(135deg,#4b6cb7, white, #4b6cb7);
+  color: #333;
+}
+
+.hero {
+  background: linear-gradient(
+    rgba(0,0,0,0.55),
+    rgba(0,0,0,0.55)
+  ),
+  url('https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=80&w=1470&auto=format&fit=crop');
+
+
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 20px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  font-size: 4rem;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 30px;
+  background: white;
+  color: #290b11;
+  text-decoration: none;
+  border: none;
+  border-radius: 40px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  background: #ffe5ec;
+}
+
+.section {
+  padding: 70px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section h2 {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #4b6cb7;
+  font-size: 2rem;
+}
+
+.event-info,
+form,
+footer,
+.schedule-item,
+.guest-item,
+.summary-box,
+.count-box {
+  background: #f4f7fb;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.event-info {
+  padding: 35px;
+  margin-bottom: 25px;
+}
+
+.event-info p {
+  margin-bottom: 12px;
+}
+
+.welcome-message {
+  background: #f4f7fb;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.countdown-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.count-box {
+  width: 140px;
+  padding: 25px 15px;
+  text-align: center;
+  background: linear-gradient(135deg, #d6336c, #4b6cb7);
+  color: white;
+}
+
+.count-box span {
+  font-size: 2.3rem;
+  font-weight: bold;
+}
+
+.count-box p {
+  margin-top: 10px;
+}
+
+#party-message {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #4b6cb7;
+}
+
+.schedule-list {
+  display: grid;
+  gap: 20px;
+}
+
+.schedule-item {
+  padding: 25px;
+  border-left: 8px solid #4b6cb7;
+  transition: 0.3s ease;
+}
+
+.schedule-item:hover {
+  transform: translateY(-5px);
+}
+
+.schedule-item h3 {
+  color: #4b6cb7;
+  margin-bottom: 8px;
+}
+
+.guest-list {
+  list-style: none;
+}
+
+.guest-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 20px;
+  margin-bottom: 15px;
+}
+
+.remove-btn {
+  background: linear-gradient(135deg, #4b6cb7, #d6336c);
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.remove-btn:hover {
+  transform: scale(1.05);
+}
+
+form {
+  padding: 40px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 15px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #4b6cb7;
+  box-shadow: 0 0 8px rgba(255,77,109,0.2);
+}
+
+textarea {
+  resize: vertical;
+}
+
+#success-message {
+  margin-top: 18px;
+  color: green;
+  font-weight: bold;
+}
+
+.summary-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.summary-box {
+  width: 220px;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.summary-box h3 {
+  font-size: 2.5rem;
+  color: #4b6cb7;
+  margin-bottom: 10px;
+}
+
+footer {
+  margin: 40px 20px;
+  padding: 30px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #4b6cb7, #d6336c);
+  color: white;
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+@media (max-width: 768px) {
+
+  .hero-content h1 {
+    font-size: 2.5rem;
+  }
+
+  .count-box {
+    width: 120px;
+  }
+
+  .summary-box {
+    width: 100%;
+  }
+
+  .guest-item {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  form {
+    padding: 25px;
+  }
+}

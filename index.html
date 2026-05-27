@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abimbola's Birthday Party</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <header class="hero">
+    <div class="hero-content">
+      <h1>Abimbola's Birthday Party 🎉</h1>
+      <p>Join us for a fun-filled celebration with games, music, food, and laughter!</p>
+      <a href="#rsvp" class="btn">RSVP Now</a>
+    </div>
+  </header>
+
+  <section class="section" id="overview">
+    <h2>Event Overview</h2>
+
+    <div class="event-info">
+      <p><strong>Child's Name:</strong> Abimbola</p>
+      <p><strong>Date:</strong> May 30, 2026</p>
+      <p><strong>Time:</strong> 2:00 PM</p>
+      <p><strong>Location:</strong> Lekki Phase 1, Lagos</p>
+    </div>
+
+    <p class="welcome-message">
+      We are excited to celebrate Abimbola's special day with family and friends.
+      Come ready for exciting games, delicious food, dancing, and unforgettable memories!
+    </p>
+  </section>
+
+  <section class="section countdown-section">
+    <h2>Countdown To The Party</h2>
+
+    <div class="countdown-container">
+      <div class="count-box">
+        <span id="days">0</span>
+        <p>Days</p>
+      </div>
+
+      <div class="count-box">
+        <span id="hours">0</span>
+        <p>Hours</p>
+      </div>
+
+      <div class="count-box">
+        <span id="minutes">0</span>
+        <p>Minutes</p>
+      </div>
+
+      <div class="count-box">
+        <span id="seconds">0</span>
+        <p>Seconds</p>
+      </div>
+    </div>
+
+    <p id="party-message"></p>
+  </section>
+
+  <section class="section">
+    <h2>Party Schedule</h2>
+
+    <div id="schedule-list" class="schedule-list"></div>
+  </section>
+
+  <section class="section">
+    <h2>Guest List</h2>
+
+    <ul id="guest-list" class="guest-list"></ul>
+  </section>
+
+  <section class="section" id="rsvp">
+    <h2>RSVP Form</h2>
+
+    <form id="rsvpForm">
+
+      <div class="form-group">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="guestNumber">Number of Guests</label>
+        <input type="number" id="guestNumber" min="1" required>
+      </div>
+
+      <div class="form-group">
+        <label for="attendance">Attendance Choice</label>
+
+        <select id="attendance" required>
+          <option value="">Select Option</option>
+          <option value="coming">Coming</option>
+          <option value="maybe">Maybe</option>
+          <option value="not-coming">Not Coming</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message (Optional)</label>
+        <textarea id="message"></textarea>
+      </div>
+
+      <button type="submit" class="btn">Submit RSVP</button>
+
+      <p id="success-message"></p>
+    </form>
+  </section>
+
+  <section class="section attendance-section">
+    <h2>Attendance Summary</h2>
+
+    <div class="summary-container">
+      <div class="summary-box">
+        <h3 id="coming-count">0</h3>
+        <p>Coming</p>
+      </div>
+
+      <div class="summary-box">
+        <h3 id="maybe-count">0</h3>
+        <p>Maybe</p>
+      </div>
+
+      <div class="summary-box">
+        <h3 id="not-coming-count">0</h3>
+        <p>Not Coming</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Made with ❤️ for Abimbola's Birthday Celebration</p>
+    <p>© 2026 Abimbola Birthday Event. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
